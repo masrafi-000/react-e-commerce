@@ -1,3 +1,7 @@
 {
-    "hello": "Hello"
+  "header": {
+    "searchBy": "Search By",
+    "cart": "Cart",
+    "login": "Login"
+  }
 }
