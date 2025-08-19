@@ -25,5 +25,13 @@
     "facebook": "Facebook",
     "instagram": "Instagram",
     "twitter": "Twitter"
+  },
+  "PageLoader": {
+    "loading": "It's Cooking . . ."
+  },
+  "pageError": {
+    "title": "Oops! Something went wrong. ",
+    "description": "Sorry - an unexpected error occurred. Please try refreshing the page or come back later.",
+    "reload": "Try again"
   }
 }

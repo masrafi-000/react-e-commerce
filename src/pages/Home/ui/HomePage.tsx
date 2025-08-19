@@ -1,20 +1,23 @@
-import { useTranslation } from "react-i18next";
-import { Link } from "react-router";
-import styles from "./HomePage.module.scss";
-
-import { Header } from "@/widgets";
+import { Button } from "@/shared/ui";
 import { Footer } from "@/widgets/Footer";
+import { Header } from "@/widgets/Header";
+import { useEffect, useState } from "react";
+import { useTranslation } from "react-i18next";
+import styles from "./HomePage.module.scss";
 
 const HomePage = () => {
   const { t } = useTranslation();
+  const [error, setError] = useState(false);
+
+  useEffect(() => {
+    if (error) throw new Error();
+  }, [error]);
 
   return (
     <div className={styles.pageWrapper}>
       <Header />
       <main className={styles.content}>
-        <h1 className={styles.title}>{t("hello")}</h1>
-
-        <Link to={"/login"}>LoginPage</Link>
+        <Button onClick={() => setError(true)}>Click</Button>
       </main>
       <Footer />
     </div>
