@@ -12,7 +12,7 @@ export const Footer = () => {
       <div className={styles.container}>
         <LogoIcon className={styles.icon} />
 
-        <div className={styles.link}>
+        <div className={styles.links}>
           <div className={styles.column}>
             <h3 className={styles.columnTitle}>{t("footer.about")}</h3>
             <ul className={styles.linkList}>

@@ -3,5 +3,27 @@
     "searchBy": "অনুসন্ধান করুন",
     "cart": "কার্ট",
     "login": "লগইন"
+  },
+  "footer": {
+    "about": "আমাদের সম্পর্কে",
+    "quickLinks": "দ্রুত লিঙ্ক",
+    "helpSupport": "সাহায্য ও সমর্থন",
+    "company": "কোম্পানি",
+    "social": "সামাজিক",
+    "copyright": "© {{year}} {{company}}. সর্বস্বত্ব সংরক্ষিত।",
+    "aboutUs": "আমাদের সম্পর্কে",
+    "ourBranches": "আমাদের শাখাগুলি",
+    "changeLog": "পরিবর্তন লগ",
+    "faqs": "সাধারণ জিজ্ঞাসা",
+    "recipes": "রেসিপি",
+    "contactUs": "যোগাযোগ করুন",
+    "termsOfService": "সেবা শর্তাবলী",
+    "privacyPolicy": "গোপনীয়তা নীতি",
+    "security": "নিরাপত্তা",
+    "blog": "ব্লগ",
+    "contact": "যোগাযোগ",
+    "facebook": "ফেসবুক",
+    "instagram": "ইনস্টাগ্রাম",
+    "twitter": "টুইটার"
   }
 }

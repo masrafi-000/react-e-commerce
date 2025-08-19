@@ -3,5 +3,27 @@
     "searchBy": "Search By",
     "cart": "Cart",
     "login": "Login"
+  },
+  "footer": {
+    "about": "About",
+    "quickLinks": "Quick Links",
+    "helpSupport": "Help & Support",
+    "company": "Company",
+    "social": "Social",
+    "copyright": "© {{year}} {{company}}. All rights reserved.",
+    "aboutUs": "About Us",
+    "ourBranches": "Our Branches",
+    "changeLog": "Change Log",
+    "faqs": "FAQs",
+    "recipes": "Recipes",
+    "contactUs": "Contact Us",
+    "termsOfService": "Terms of Service",
+    "privacyPolicy": "Privacy Policy",
+    "security": "Security",
+    "blog": "Blog",
+    "contact": "Contact",
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "twitter": "Twitter"
   }
 }
